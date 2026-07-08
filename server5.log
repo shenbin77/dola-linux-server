@@ -1,0 +1,10 @@
+[DOLA CDP API] Listening on http://0.0.0.0:18762
+[DOLA CDP API] Chrome CDP on port 9223
+[DOLA CDP API] Data dir: /home/ubuntu/dola-server
+[Task 1] Connecting to Chrome CDP...
+[Task 1] Connected to tab: Dola AI - Your everyday AI assistant (https://www.dola.com/chat/)
+[Task 1] Inspecting page...
+[Task 1] Page: title="Dola AI - Your everyday AI assistant", hasReady=false, hasQuota=false
+[Task 1] Video click: {"clicked":true}
+[Task 1] FAILED: Failed to click send button: send button disabled Error: Failed to click send button: send button disabled
+    at generateVideo (/home/ubuntu/dola-server/dola_server.js:462:15)

@@ -1,0 +1,61 @@
+[clip_002] Starting DOLA direct API submit
+[clip_002] Prompt length: 1075
+[clip_002] Step 1: Navigate to fresh chat...
+[clip_002] Step 2: Installing duration patch...
+[clip_002] Patch: {"installed":true,"targetDuration":10}
+[clip_002] Step 3: Switch to video mode...
+[clip_002] Video mode: {"clicked":true,"text":"Create Video"}
+[clip_002] Step 4: Check model...
+[clip_002] Model: {"model":"Seedance 2.0 Fast","disabled":false}
+[clip_002] Step 5: Select duration...
+[clip_002] Duration: {"clicked":true,"text":"10s"}
+[clip_002] Step 6: Fill prompt...
+[clip_002] Input element: {"found":true,"tag":"div","role":"textbox","contentEditable":"true","placeholder":"","className":"container-HgJMSs pt-4 -mt-4 box-content editor-wdKsIA","x":720,"y":833,"w":760,"h":28}
+[clip_002] Text verify: [{"tag":"div","length":1075,"preview":"Please generate a fictional dark-style interior photography short film. All visu"},{"tag":"textarea","length":1,"preview":"x"}]
+[clip_002] Step 7: Click send...
+[clip_002] Input area buttons: [{"text":"shen bin145","disabled":false,"x":17,"y":887,"w":246,"h":36,"hasSvg":true},{"text":"Reference Image","disabled":false,"x":874,"y":877,"w":153,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1400,"y":877,"w":32,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1454,"y":875,"w":36,"h":36,"hasSvg":true}]
+[clip_002] Send: {"clicked":true,"x":1454,"y":875,"w":36}
+[clip_002] After send: {"url":"https://www.dola.com/chat/38415499227517713","title":"Dark Interior Film - Dola","bodyLen":1674}
+[clip_002] Step 8: Polling for video...
+[clip_002] Polling... 10s
+[clip_002] Polling... 20s
+[clip_002] Polling... 30s
+[clip_002] Polling... 40s
+[clip_002] Polling... 50s
+[clip_002] Polling... 60s
+[clip_002] Still generating... 60s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_002] Polling... 70s
+[clip_002] Polling... 80s
+[clip_002] Polling... 90s
+[clip_002] Polling... 100s
+[clip_002] Polling... 110s
+[clip_002] Polling... 120s
+[clip_002] Still generating... 120s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_002] Polling... 130s
+[clip_002] Polling... 140s
+[clip_002] Polling... 150s
+[clip_002] Polling... 160s
+[clip_002] Polling... 170s
+[clip_002] Polling... 180s
+[clip_002] Still generating... 180s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_002] Polling... 190s
+[clip_002] Polling... 200s
+[clip_002] Polling... 210s
+[clip_002] Polling... 220s
+[clip_002] Polling... 230s
+[clip_002] Polling... 240s
+[clip_002] Still generating... 240s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_002] Polling... 250s
+[clip_002] Polling... 260s
+[clip_002] Polling... 270s
+[clip_002] Polling... 280s
+[clip_002] Polling... 290s
+[clip_002] Polling... 300s
+[clip_002] Still generating... 300s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_002] Polling... 310s
+[clip_002] Polling... 320s
+[clip_002] Polling... 330s
+[clip_002] Polling... 340s
+[clip_002] Polling... 350s
+[clip_002] Polling... 360s
+[clip_002] Still generating... 360s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo

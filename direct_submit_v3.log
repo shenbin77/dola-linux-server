@@ -1,0 +1,44 @@
+[clip_003] Starting DOLA direct API submit
+[clip_003] Prompt length: 900
+[clip_003] Step 1: Navigate to fresh chat...
+[clip_003] Step 2: Installing duration patch...
+[clip_003] Patch: {"installed":true,"targetDuration":10}
+[clip_003] Step 3: Switch to video mode...
+[clip_003] Video mode: {"clicked":true,"text":"Create Video"}
+[clip_003] Step 4: Check model...
+[clip_003] Model: {"model":"Seedance 2.0 Fast","disabled":false}
+[clip_003] Step 5: Select duration...
+[clip_003] Duration: {"clicked":true,"text":"10s"}
+[clip_003] Step 6: Fill prompt...
+[clip_003] Input element: {"found":true,"tag":"div","role":"textbox","contentEditable":"true","placeholder":"","className":"container-HgJMSs pt-4 -mt-4 box-content editor-wdKsIA","x":720,"y":833,"w":760,"h":28}
+[clip_003] Text verify: [{"tag":"div","length":900,"preview":"A dimly lit stone chamber with warm candlelight, slow smoke drifting through hum"},{"tag":"textarea","length":1,"preview":"x"}]
+[clip_003] Step 7: Click send...
+[clip_003] Input area buttons: [{"text":"shen bin145","disabled":false,"x":17,"y":887,"w":246,"h":36,"hasSvg":true},{"text":"Reference Image","disabled":false,"x":874,"y":877,"w":153,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1400,"y":877,"w":32,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1454,"y":875,"w":36,"h":36,"hasSvg":true}]
+[clip_003] Send: {"clicked":true,"x":1454,"y":875,"w":36}
+[clip_003] After send: {"url":"https://www.dola.com/chat/38415628122979089","title":"New Chat - Dola","bodyLen":1711}
+[clip_003] Step 8: Polling for video...
+[clip_003] Polling... 10s
+[clip_003] Polling... 20s
+[clip_003] Polling... 30s
+[clip_003] Polling... 40s
+[clip_003] Polling... 50s
+[clip_003] Polling... 60s
+[clip_003] Still generating... 60s. Tail:  points and be ready in 1-3 minute. I'll send it to you when it's done.You still have 2 points left 
+[clip_003] Polling... 70s
+[clip_003] Polling... 80s
+[clip_003] Polling... 90s
+[clip_003] Polling... 100s
+[clip_003] Polling... 110s
+[clip_003] Polling... 120s
+[clip_003] Still generating... 120s. Tail:  points and be ready in 1-3 minute. I'll send it to you when it's done.You still have 2 points left 
+[clip_003] Polling... 130s
+[clip_003] Polling... 140s
+[clip_003] Polling... 150s
+[clip_003] Polling... 160s
+[clip_003] Polling... 170s
+[clip_003] Polling... 180s
+[clip_003] Still generating... 180s. Tail:  points and be ready in 1-3 minute. I'll send it to you when it's done.You still have 2 points left 
+[clip_003] Polling... 190s
+[clip_003] Polling... 200s
+[clip_003] Video ready! URL: text-ready
+[clip_003] FAILED: Video generation timed out (15 min)

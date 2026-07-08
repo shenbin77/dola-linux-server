@@ -1,0 +1,67 @@
+[clip_001] Starting DOLA video generation v2
+[clip_001] CDP port: 9223
+[clip_001] Output: /home/ubuntu/dola-server/downloads/dola-account-01/clip_001.mp4
+[clip_001] Prompt length: 474
+[clip_001] Chrome version: Chrome/149.0.7827.114
+[clip_001] Navigating to fresh DOLA chat...
+[clip_001] Attached to tab: https://www.dola.com/chat/
+[clip_001] Fresh chat page loaded
+[clip_001] Step 2: Looking for Create Video button...
+[clip_001] Create Video: {"clicked":true,"text":"Create Video","cls":"shrink-0 items-center justify-center font-[400] whitespace-nowrap select-none [&"}
+[clip_001] Step 3: Checking model selection...
+[clip_001] Model: {"found":true,"text":"Seedance 2.0 Fast","disabled":false}
+[clip_001] Step 4: Setting duration to 10s...
+[clip_001] Duration: {"clicked":true,"text":"10s"}
+[clip_001] Step 5: Setting ratio to 9:16...
+[clip_001] Ratio: {"selected":false}
+[clip_001] Step 6: Filling prompt via CDP Input...
+[clip_001] Textarea focus: {"found":true,"x":1540,"y":0,"placeholder":""}
+[clip_001] Prompt entered: {"value":"x","length":1}
+[clip_001] Step 7: Clicking send...
+[clip_001] Visible buttons: [{"text":"shen bin145","cls":"w-full h-full","disabled":false,"x":17,"y":887,"w":246,"h":36,"hasSvg":true,"aria":""},{"text":"","cls":"flex shrink-0 items-center justify-center font-[400] whitesp","disabled":false,"x":296,"y":15,"w":26,"h":26,"hasSvg":true,"aria":""},{"text":"Download Desktop App","cls":"semi-button semi-button-primary samantha-button-BghSMg terti","disabled":false,"x":1688,"y":10,"w":216,"h":36,"hasSvg":false,"aria":""},{"text":"Reference Image","cls":"shrink-0 items-center justify-center font-[400] whitespace-n","disabled":false,"x":874,"y":877,"w":153,"h":32,"hasSvg":true,"aria":""},{"text":"Seedance 2.0 Fast","cls":"hover:cursor-pointer","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true,"aria":""},{"text":"Seedance 2.0 Fast","cls":"shrink-0 items-center justify-center font-[400] whitespace-n","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true,"aria":""},{"text":"10s","cls":"hover:cursor-pointer","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true,"aria":""},{"text":"10s","cls":"shrink-0 items-center justify-center font-[400] whitespace-n","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true,"aria":""},{"text":"Ratio","cls":"hover:cursor-pointer","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true,"aria":""},{"text":"Ratio","cls":"shrink-0 items-center justify-center font-[400] whitespace-n","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true,"aria":""},{"text":"","cls":"shrink-0 font-[400] whitespace-nowrap select-none [&_svg]:sh","disabled":false,"x":1400,"y":877,"w":32,"h":32,"hasSvg":true,"aria":""},{"text":"","cls":"shrink-0 font-[400] whitespace-nowrap select-none [&_svg]:sh","disabled":false,"x":1454,"y":875,"w":36,"h":36,"hasSvg":true,"aria":""}]
+[clip_001] Send: {"clicked":true,"via":"svg-icon","count":2}
+[clip_001] After send check: {"taValue":"x","taValueLen":1,"url":"https://www.dola.com/chat/38415572730449169"}
+[clip_001] Send may have failed (textarea not cleared). Retrying with CDP Input.dispatchKeyEvent...
+[clip_001] Retry check: {"taValueLen":1,"url":"https://www.dola.com/chat/38415572730449169"}
+[clip_001] Step 8: Verifying submission...
+[clip_001] Page state: {"url":"https://www.dola.com/chat/38415572730449169","title":"Dark Fantasy Xianxia - Dola","hasQuotaBlock":false,"hasPortraitBlock":false,"hasContentReject":false,"hasGenerating":false,"hasReady":false,"bodyLen":1122,"bodyTail":"otsteps on stone, wind echoing through cave, magical chimes, and subtle English narration if characters speak. （参考图均为 AI模拟演员  ，不是真实人像，不涉及侵犯肖像权），亲测有用！！！也欢迎大家看看我吧，我的作品也挺好看的[害羞R][害羞R][害羞R]\nThank you for your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or want to create something else, feel free to let me know. I'd be happy to help bring your next vision to life!\nCreate Video\nReference Image\nSeedance 2.0 Fast\n10s\nRatio\nDescribe the actions in the video\n﻿\n","chatUrl":"https://www.dola.com/chat/38415572730449169"}
+[clip_001] Submit OK! Chat URL: https://www.dola.com/chat/38415572730449169
+[clip_001] Step 9: Polling for video...
+[clip_001] Polling... 10s
+[clip_001] Polling... 20s
+[clip_001] Polling... 30s
+[clip_001] Polling... 40s
+[clip_001] Polling... 50s
+[clip_001] Polling... 60s
+[clip_001] Still generating... 60s. Body tail: your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or wan
+[clip_001] Polling... 70s
+[clip_001] Polling... 80s
+[clip_001] Polling... 90s
+[clip_001] Polling... 100s
+[clip_001] Polling... 110s
+[clip_001] Polling... 120s
+[clip_001] Still generating... 120s. Body tail: your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or wan
+[clip_001] Polling... 130s
+[clip_001] Polling... 140s
+[clip_001] Polling... 150s
+[clip_001] Polling... 160s
+[clip_001] Polling... 170s
+[clip_001] Polling... 180s
+[clip_001] Still generating... 180s. Body tail: your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or wan
+[clip_001] Polling... 190s
+[clip_001] Polling... 200s
+[clip_001] Polling... 210s
+[clip_001] Polling... 220s
+[clip_001] Polling... 230s
+[clip_001] Polling... 240s
+[clip_001] Still generating... 240s. Body tail: your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or wan
+[clip_001] Polling... 250s
+[clip_001] Polling... 260s
+[clip_001] Polling... 270s
+[clip_001] Polling... 280s
+[clip_001] Polling... 290s
+[clip_001] Polling... 300s
+[clip_001] Still generating... 300s. Body tail: your valuable feedback and support! I'm glad you enjoyed the video. If you have any new ideas or wan
+[clip_001] Polling... 310s
+[clip_001] Polling... 320s
+[clip_001] Polling... 330s

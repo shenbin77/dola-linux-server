@@ -1,0 +1,292 @@
+﻿[
+  {
+    "name": "hook_slardar_session_id",
+    "value": "2026070300041601347760D6C68126D88F",
+    "domain": "www.dola.com",
+    "path": "/doubao/chat/scripts/workers",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": -1
+  },
+  {
+    "name": "hook_slardar_session_id",
+    "value": "2026070300041356089F0B8720FF1B5D7A",
+    "domain": "www.dola.com",
+    "path": "/chat",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": -1
+  },
+  {
+    "name": "i18next",
+    "value": "zh",
+    "domain": "www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Strict",
+    "expires": 1814544253
+  },
+  {
+    "name": "dbx-web-theme",
+    "value": "light",
+    "domain": "www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1817568253
+  },
+  {
+    "name": "passport_csrf_token",
+    "value": "d7cf9c4402d5ab5cecea5bb461da8290",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": false,
+    "sameSite": "None",
+    "expires": 1788086428.887869
+  },
+  {
+    "name": "passport_csrf_token_default",
+    "value": "d7cf9c4402d5ab5cecea5bb461da8290",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1788086428.887932
+  },
+  {
+    "name": "msToken",
+    "value": "XsNvIKdUNvjOllfmTPB6pEATs1pvp6xmHMhSIl72Aj6sqpTAEeCYceZEBQT-Hdr9F-giuKijRGe0ka5FViYE9YUFSwb4FOTUWWJkJUdDRz-IRe8iF4n5XQ==",
+    "domain": "www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1790678480
+  },
+  {
+    "name": "odin_tt",
+    "value": "50d19c5915b811951b73786916c5d70b4751b95ad4bc431c3f52871f6b9c2ad857208496f710e32b6a85754d526ac8949aeafae81276a9ec445c460cc117052c",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1814438480.67002
+  },
+  {
+    "name": "passport_auth_status",
+    "value": "5ad3fadefee4c1ada8d56d481ee7fc7a%2C",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1785494480.670054
+  },
+  {
+    "name": "passport_auth_status_ss",
+    "value": "5ad3fadefee4c1ada8d56d481ee7fc7a%2C",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expires": 1785494480.670075
+  },
+  {
+    "name": "sid_guard",
+    "value": "adeeb2605748ff96cefd9b72db6ecc8b%7C1782902480%7C5184000%7CSun%2C+30-Aug-2026+10%3A41%3A20+GMT",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1814006480.670093
+  },
+  {
+    "name": "uid_tt",
+    "value": "bcade73152c319cce76ea989446c4b82e381081b64f357324ba5f01bf26b7985",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1788086480.670114
+  },
+  {
+    "name": "uid_tt_ss",
+    "value": "bcade73152c319cce76ea989446c4b82e381081b64f357324ba5f01bf26b7985",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expires": 1788086480.670132
+  },
+  {
+    "name": "sid_tt",
+    "value": "adeeb2605748ff96cefd9b72db6ecc8b",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1788086480.670149
+  },
+  {
+    "name": "sessionid",
+    "value": "adeeb2605748ff96cefd9b72db6ecc8b",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1788086480.670167
+  },
+  {
+    "name": "sessionid_ss",
+    "value": "adeeb2605748ff96cefd9b72db6ecc8b",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expires": 1788086480.670185
+  },
+  {
+    "name": "has_biz_token",
+    "value": "false",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1788086480.670202
+  },
+  {
+    "name": "sid_ucp_v1",
+    "value": "1.0.0-KDFhZWExOGVkMjM1NmJiNjQxMDllNWFmOGVlZGMzNDQzYjYxMTNiYzMKIAiFiJqV4rW4omoQ0N2T0gYYt6AeIAwwh9WT0gY4CEASEAMaA215YiIgYWRlZWIyNjA1NzQ4ZmY5NmNlZmQ5YjcyZGI2ZWNjOGI",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1788086480.67022
+  },
+  {
+    "name": "ssid_ucp_v1",
+    "value": "1.0.0-KDFhZWExOGVkMjM1NmJiNjQxMDllNWFmOGVlZGMzNDQzYjYxMTNiYzMKIAiFiJqV4rW4omoQ0N2T0gYYt6AeIAwwh9WT0gY4CEASEAMaA215YiIgYWRlZWIyNjA1NzQ4ZmY5NmNlZmQ5YjcyZGI2ZWNjOGI",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expires": 1788086480.670244
+  },
+  {
+    "name": "store-idc",
+    "value": "mya",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1814438480.67027
+  },
+  {
+    "name": "store-country-code",
+    "value": "sg",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1814438480.670286
+  },
+  {
+    "name": "store-country-code-src",
+    "value": "uid",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expires": 1814438480.670303
+  },
+  {
+    "name": "flow_cur_user_sec_id",
+    "value": "Kz9bAGEdJCBsLCAyGEExISMCG1lKIyYSUCsYQFc7VVF0BilBI04tOhg1OztXDRRLIw8rJx0+JCRLAi0qMnpOQCtFHRd5WCI7OQoYOw==",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1785600255
+  },
+  {
+    "name": "flow_multi_user_sec_info",
+    "value": "Kz9bAGEdJCBsLCAyGEExISMCG1lKIyYSUCsYQFc7VVF0BilBI04tOhg1OztXDRRLIw8rJx0+JCRLAi0qMnpOQCtFHRd5WCI7OQoYOxcQCg1KAQRJWhpbQEBARlsVW1NOVw==",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1785494480
+  },
+  {
+    "name": "s_v_web_id",
+    "value": "verify_mr21zgzh_LGvOVvhk_a2bi_4swV_97iQ_m0gmRvXRGZMo",
+    "domain": "www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1788093000
+  },
+  {
+    "name": "flow_ssr_sidebar_expand",
+    "value": "1",
+    "domain": "www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": -1
+  },
+  {
+    "name": "flow_user_country",
+    "value": "TW",
+    "domain": ".www.dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": 1814544256
+  },
+  {
+    "name": "biz_trace_id",
+    "value": "09cf88ea",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expires": -1
+  },
+  {
+    "name": "ttwid",
+    "value": "1%7CnzWmNW9qkbga_2haaZ5qZhbt63GVx-v1WXc-dIMWI3o%7C1783008256%7Ca0f41f1038ec6c89786b318fdbcd545b8677fb058579b975e1ba5fd61e88c8fd",
+    "domain": ".dola.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expires": 1814544256.383419
+  }
+]

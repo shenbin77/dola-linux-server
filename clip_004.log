@@ -1,0 +1,29 @@
+[clip_004] Starting DOLA direct API submit
+[clip_004] Prompt length: 780
+[clip_004] Step 1: Navigate to fresh chat...
+[clip_004] Step 2: Installing duration patch...
+[clip_004] Patch: {"installed":true,"targetDuration":10}
+[clip_004] Step 3: Switch to video mode...
+[clip_004] Video mode: {"clicked":true,"text":"Create Video"}
+[clip_004] Step 4: Check model...
+[clip_004] Model: {"model":"Seedance 2.0 Fast","disabled":false}
+[clip_004] Step 5: Select duration...
+[clip_004] Duration: {"clicked":true,"text":"10s"}
+[clip_004] Step 6: Fill prompt...
+[clip_004] Input element: {"found":true,"tag":"div","role":"textbox","contentEditable":"true","placeholder":"","className":"container-HgJMSs pt-4 -mt-4 box-content editor-wdKsIA","x":720,"y":833,"w":760,"h":28}
+[clip_004] Text verify: [{"tag":"div","length":780,"preview":"A mysterious figure in dark hooded robes stands in an underground stone chamber,"},{"tag":"textarea","length":1,"preview":"x"}]
+[clip_004] Step 7: Click send...
+[clip_004] Input area buttons: [{"text":"shen bin145","disabled":false,"x":17,"y":887,"w":246,"h":36,"hasSvg":true},{"text":"Reference Image","disabled":false,"x":874,"y":877,"w":153,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"Seedance 2.0 Fast","disabled":false,"x":1037,"y":877,"w":176,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"10s","disabled":false,"x":1223,"y":877,"w":73,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"Ratio","disabled":false,"x":1306,"y":877,"w":84,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1400,"y":877,"w":32,"h":32,"hasSvg":true},{"text":"","disabled":false,"x":1454,"y":875,"w":36,"h":36,"hasSvg":true}]
+[clip_004] Send: {"clicked":true,"x":1454,"y":875,"w":36}
+[clip_004] After send: {"url":"https://www.dola.com/chat/38415370208326161","title":"Mysterious Ritual Scene - Dola","bodyLen":1434}
+[clip_004] Step 8: Polling for video...
+[clip_004] Polling... 10s
+[clip_004] Polling... 20s
+[clip_004] Polling... 30s
+[clip_004] Polling... 40s
+[clip_004] Polling... 50s
+[clip_004] Polling... 60s
+[clip_004] Still generating... 60s. Tail: eos longer than 10 seconds is not supported. Do you want to continue generating a 10-second video fo
+[clip_004] Polling... 70s
+[clip_004] Polling... 80s
+[clip_004] Polling... 90s
